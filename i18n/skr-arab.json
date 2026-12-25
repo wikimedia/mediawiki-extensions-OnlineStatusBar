@@ -1,0 +1,29 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"onlinestatusbar-desc": "حالت بار جیہڑا ݙکھیندا ہے جو ورتن آلا اپݨے ورتن آلا صفحے تے آن لائن ہے یا کائنی",
+	"prefs-onlinestatus": "آن لائن حیثیت",
+	"onlinestatusbar-used": "اپݨے ورتن آلا صفحیاں تے اپݨی آن لائن حالت وکھاوو",
+	"onlinestatusbar-hide": "ورتن آلا صفحیاں تے حالت بار لکاوو تاں جو صرف جادوئی لفظ ورتیا ونڄے (ترقی یافتہ ورتن آلے کیتے)",
+	"onlinestatusbar-away": "مقرر ویلے دے بعد خودکار طور تے غیر حاضر سمجھو",
+	"onlinestatusbar-purge": "جݙاں وی تساں لاگ ان یا لاگ آؤٹ کرو ورتن آلے صفحے کوں تازہ کرو",
+	"onlinestatusbar-status": "طے شدہ حالت کیہڑی ہے جیہڑی تساں ورتݨا چاہندے ہو؟",
+	"onlinestatusbar-away-time": "کتنے منٹاں بعد تہاکوں غیر حاضر نشان کیتا ونڄے؟",
+	"onlinestatusbar-title-online": "{{GENDER:$1|آن لائن}}",
+	"onlinestatusbar-title-busy": "{{GENDER:$1|مصروف}}",
+	"onlinestatusbar-title-away": "{{GENDER:$1|غیر حاضر}}",
+	"onlinestatusbar-title-hidden": "{{GENDER:$1|لکیا ہویا}}",
+	"onlinestatusbar-title-offline": "{{GENDER:$1|آف لائن}}",
+	"onlinestatusbar-title-unknown": "{{GENDER:$1|نامعلوم}}",
+	"onlinestatusbar-tooltip-online": "{{GENDER:$1|ایہ ورتن آلا}} ہݨ آن لائن ہے",
+	"onlinestatusbar-tooltip-busy": "{{GENDER:$1|ایہ ورتن آلا}} مصروف ہے تے دستیاب نہ ہو سڳدا",
+	"onlinestatusbar-tooltip-away": "{{GENDER:$1|ایہ ورتن آلا}} غیر فعال ہے تے دستیاب نہ ہو سڳدا",
+	"onlinestatusbar-tooltip-offline": "{{GENDER:$1|ایہ ورتن آلا}} آف لائن ہے",
+	"onlinestatusbar-tooltip-unknown": "{{GENDER:$1|ایں ورتن آلے}} دی حالت نامعلوم ہے",
+	"apihelp-query+onlinestatus-summary": "ورتن آلے دی آن لائن حالت تے جنس واپس کریندی ہے",
+	"apihelp-query+onlinestatus-param-user": "اوں ورتن آلے دا ناں جیندی حالت گھنݨی ہے",
+	"apihelp-query+onlinestatus-example": "Petrb دی آن لائن حالت ݙکھاؤ"
+}
